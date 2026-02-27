@@ -29,6 +29,7 @@ bzl_library(
         "@rules_rust_prost//:bzl_lib",
         "@rules_rust_protobuf//:bzl_lib",
         "@rules_rust_wasm_bindgen//:bzl_lib",
+        "@rules_rust_mutation//:bzl_lib",
     ],
 )
 
@@ -245,6 +246,13 @@ stardoc(
 )
 
 stardoc(
+    name = "rust_mutation",
+    out = "src/rust_mutation.md",
+    input = "@rules_rust_mutation//:defs.bzl",
+    deps = ["@rules_rust_mutation//:bzl_lib"],
+)
+
+stardoc(
     name = "rust_settings",
     out = "src/rust_settings.md",
     func_template = "rust_settings_func.vm",
@@ -275,6 +283,7 @@ mdbook(
         ":rust_doc",
         ":rust_fmt",
         ":rust_mdbook",
+        ":rust_mutation",
         ":rust_prost",
         ":rust_protobuf",
         ":rust_pyo3",

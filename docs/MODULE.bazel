@@ -23,6 +23,12 @@ local_path_override(
     path = "../extensions/mdbook",
 )
 
+bazel_dep(name = "rules_rust_mutation", version = "0.0.0")
+local_path_override(
+    module_name = "rules_rust_mutation",
+    path = "../extensions/mutation",
+)
+
 bazel_dep(name = "rules_rust_prost", version = "0.0.0")
 local_path_override(
     module_name = "rules_rust_prost",

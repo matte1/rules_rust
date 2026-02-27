@@ -26,6 +26,7 @@
 - [Extensions](./extensions.md)
     - [bindgen](./rust_bindgen.md)
     - [mdbook](./rust_mdbook.md)
+    - [mutation](./rust_mutation.md)
     - [prost](./rust_prost.md)
     - [protobuf](./rust_protobuf.md)
     - [pyo3](./rust_pyo3.md)
